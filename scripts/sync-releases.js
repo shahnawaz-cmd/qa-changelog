@@ -172,6 +172,70 @@ function realignReleases() {
   console.log('✅ GitHub releases are now perfectly aligned in chronological descending order!');
 }
 
+/**
+ * Auto-create missing GitHub Releases for any CHANGELOG.md entries that have a ticket key
+ * not yet present in existing GitHub Releases.
+ */
+function syncMissingReleases(entries) {
+  let existingReleases = [];
+  try {
+    const raw = runCommand('gh release list --limit 200 --json tagName,name');
+    existingReleases = JSON.parse(raw || '[]');
+  } catch (e) {
+    console.warn('⚠️ Could not list GitHub releases via gh CLI; skipping auto-create.', e.message);
+    return;
+  }
+
+  const existingText = existingReleases
+    .map(r => `${r.tagName || ''} ${r.name || ''}`.toUpperCase())
+    .join('\n');
+
+  const missing = [];
+  const seenTickets = new Set();
+
+  for (const entry of entries) {
+    if (!entry.ticket) continue;
+    if (seenTickets.has(entry.ticket)) continue;
+    seenTickets.add(entry.ticket);
+
+    if (!existingText.includes(entry.ticket)) {
+      missing.push(entry);
+    }
+  }
+
+  if (missing.length === 0) {
+    console.log('✅ All CHANGELOG.md ticket entries already have GitHub Releases.');
+    return;
+  }
+
+  // Sort ascending (oldest first -> newest last) so GitHub displays newest at the top
+  missing.sort((a, b) => a.date - b.date);
+  console.log(`🚀 Creating ${missing.length} missing GitHub Release(s) in chronological order...`);
+
+  const tempNotes = path.join(__dirname, '..', '_temp_release_notes.md');
+  const newestOverallDate = entries.length > 0 ? entries[0].date : new Date(0);
+
+  for (let i = 0; i < missing.length; i++) {
+    const entry = missing[i];
+    const tag = `rel-${entry.dateIso}-${entry.ticket.toLowerCase()}`;
+    const cleanText = entry.text.replace(/\s*\[\[.*?\]\(.*?\)\]\.?$/, '').trim();
+    const shortSummary = cleanText.length > 80 ? `${cleanText.slice(0, 77)}...` : cleanText;
+    const title = `${entry.dateFormatted} — ${shortSummary} (${entry.ticket})`.replace(/"/g, '\\"');
+    const isLatest = (i === missing.length - 1) && (entry.date >= newestOverallDate);
+    const latestFlag = isLatest ? '--latest' : '--latest=false';
+
+    fs.writeFileSync(tempNotes, `### ${entry.dateFormatted}\n\n${entry.raw}\n`, 'utf8');
+    try {
+      runCommand(`gh release create ${tag} --title "${title}" -F "${tempNotes}" ${latestFlag}`);
+      console.log(`✓ [${i + 1}/${missing.length}] Created ${tag}${isLatest ? ' [LATEST]' : ''}`);
+    } catch (e) {
+      console.warn(`⚠️ Failed to create release ${tag}: ${e.message}`);
+    }
+  }
+
+  if (fs.existsSync(tempNotes)) fs.unlinkSync(tempNotes);
+}
+
 function main() {
   const isRealign = process.argv.includes('--realign');
   if (isRealign) {
@@ -197,6 +261,8 @@ function main() {
   } else {
     console.log('⚠️ Please ensure CHANGELOG.md maintains newest dates on top.');
   }
+
+  syncMissingReleases(entries);
 }
 
 main();

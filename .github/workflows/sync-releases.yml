@@ -6,6 +6,7 @@ on:
       - main
     paths:
       - 'CHANGELOG.md'
+      - 'scripts/sync-releases.js'
   workflow_dispatch:
     inputs:
       realign:
