@@ -14,14 +14,26 @@ This document tracks all QA-verified defect fixes, enhancements, and production 
 ### **November 2026**
 * **Nov 27, 2026** — SCC: Migrated SmartCarCheck.uk (228 routes, member area, preview, checkout & Payload CMS) to Next.js and released to production (DEV CIT Passed) [[V2-6015](https://empirepixel.atlassian.net/browse/V2-6015)].
 * **Nov 24, 2026** — Classic Decoder: Resolved all 8 reported members/site JS errors (0 console errors across routes; DEV & PROD CIT Passed) [[V2-5964](https://empirepixel.atlassian.net/browse/V2-5964)].
+* **Nov 24, 2026** — Classic Decoder: Streaming QA feedback fixes [[V2-5899](https://empirepixel.atlassian.net/browse/V2-5899)].
 * **Nov 16, 2026** — Changed maintenance dataset from Firestone to Edmunds [[V2-5947](https://empirepixel.atlassian.net/browse/V2-5947)].
 * **Nov 16, 2026** — Classic Decoder: Fixed incorrect VIN dropdown on preview page [[V2-5962](https://empirepixel.atlassian.net/browse/V2-5962)].
+* **Nov 13, 2026** — Classic Decoder: Updates from Sergey (Sprint 101) [[V2-5900](https://empirepixel.atlassian.net/browse/V2-5900)].
 * **Nov 11, 2026** — KOD: Deployed 14 KODs (ferrariwindowsticker.com, landroverwindowsticker.com, bentleywindowsticker.com, nissanwindowsticker.com, lamborghiniwindowsticker.com, astonmartinwindowsticker.com, harleydavidsonwindowsticker.com, mazdawindowsticker.com, genesiswindowsticker.com, rollsroycewindowsticker.com, rangeroverwindowsticker.com, jaguarwindowsticker.com, teslawindowstickers.com) [[V2-5961](https://empirepixel.atlassian.net/browse/V2-5961)].
 * **Nov 11, 2026** — Cardatabases: Updates from Sergey [[V2-5973](https://empirepixel.atlassian.net/browse/V2-5973)].
+* **Nov 11, 2026** — Cardatabases: Migrated to Payload CMS [[V2-5949](https://empirepixel.atlassian.net/browse/V2-5949)].
+* **Nov 11, 2026** — Classic Decoder: Preview page design & streaming flow integration with checkout [[V2-5898](https://empirepixel.atlassian.net/browse/V2-5898)].
+* **Nov 11, 2026** — Translation: Deep review, analysis, and defect fixes [[V2-5905](https://empirepixel.atlassian.net/browse/V2-5905)].
 * **Nov 11, 2026** — SCC: Integrated new preview page & streaming flow [[V2-5894](https://empirepixel.atlassian.net/browse/V2-5894)].
 * **Nov 10, 2026** — SCC: Removed basic credit purchase flow from members area, keeping generation only [[V2-5919](https://empirepixel.atlassian.net/browse/V2-5919)].
+* **Nov 09, 2026** — VNCA: Updated meta title and description for translated pages [[V2-5968](https://empirepixel.atlassian.net/browse/V2-5968)].
 * **Nov 06, 2026** — VDB: Migrated to Next.js with Payload in new codebase [[V2-5959](https://empirepixel.atlassian.net/browse/V2-5959)].
+* **Nov 06, 2026** — KOD: Enabled translations for KOD sites [[V2-5917](https://empirepixel.atlassian.net/browse/V2-5917)].
+* **Nov 06, 2026** — Streaming Preview Page: Added reviews and moved email/phone collection inline [[V2-5895](https://empirepixel.atlassian.net/browse/V2-5895)].
+* **Nov 06, 2026** — Streaming Preview Page: Lookup form fixes [[V2-5896](https://empirepixel.atlassian.net/browse/V2-5896)].
 * **Nov 04, 2026** — Panther: Supplemented missing features data [[V2-5888](https://empirepixel.atlassian.net/browse/V2-5888)].
+* **Nov 04, 2026** — VSR: Web & Payload updates [[V2-5733](https://empirepixel.atlassian.net/browse/V2-5733)].
+* **Nov 03, 2026** — Streaming Preview Page: Handled missing VIN & pricing display cases [[V2-5897](https://empirepixel.atlassian.net/browse/V2-5897)].
+* **Nov 02, 2026** — Classic Decoder: Research pages UI & SEO feedback updates [[V2-5907](https://empirepixel.atlassian.net/browse/V2-5907)].
 
 ---
 
@@ -29,9 +41,12 @@ This document tracks all QA-verified defect fixes, enhancements, and production 
 * **Oct 30, 2026** — RepairPal: Data preprocess, format & upload to DB [[V2-5950](https://empirepixel.atlassian.net/browse/V2-5950)].
 * **Oct 30, 2026** — DVH: App release [[V2-5914](https://empirepixel.atlassian.net/browse/V2-5914)].
 * **Oct 29, 2026** — CNV: App release [[V2-5915](https://empirepixel.atlassian.net/browse/V2-5915)].
+* **Oct 29, 2026** — KOD: Completed QA fixes for 13 migrated sites [[V2-5909](https://empirepixel.atlassian.net/browse/V2-5909)].
+* **Oct 29, 2026** — KOD: Migrated 13 pending sites [[V2-5908](https://empirepixel.atlassian.net/browse/V2-5908)].
 * **Oct 27, 2026** — SCC: App release (payment library update & bug fixes) [[V2-5916](https://empirepixel.atlassian.net/browse/V2-5916)].
 * **Oct 20, 2026** — DataFast setup for main properties [[V2-5951](https://empirepixel.atlassian.net/browse/V2-5951)].
 * **Oct 20, 2026** — Updated EV API for additional files collected [[V2-5892](https://empirepixel.atlassian.net/browse/V2-5892)].
+* **Oct 20, 2026** — VNCA: Site updates [[V2-5942](https://empirepixel.atlassian.net/browse/V2-5942)].
 * **Oct 19, 2026** — Cardatabases (CDB): Added several samples for cars data [[V2-5889](https://empirepixel.atlassian.net/browse/V2-5889)].
 * **Oct 16, 2026** — KOD (Alfa Romeo, Chevrolet, Ford by VIN): Migration to new codebase [[V2-5901](https://empirepixel.atlassian.net/browse/V2-5901)].
 * **Oct 16, 2026** — CWA MVP: Fixed sticker generate issue for Theme V2 [[V2-5922](https://empirepixel.atlassian.net/browse/V2-5922)].
