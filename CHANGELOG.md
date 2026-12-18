@@ -5,6 +5,8 @@ This document tracks all QA-verified defect fixes, enhancements, and production 
 ---
 
 ### **December 2026**
+* **Dec 17, 2026** — SCC: In App Purchase [[V2-6065](https://empirepixel.atlassian.net/browse/V2-6065)].
+* **Dec 16, 2026** — CWA: Updated member area specs [[V2-5801](https://empirepixel.atlassian.net/browse/V2-5801)].
 * **Dec 08, 2026** — CNV: Migrated ConsultaDeVIN.com (288 URLs, Spanish default, Payload CMS, streaming preview, checkout & pricing) to Next.js (DEV & PROD CIT Passed) [[V2-6007](https://empirepixel.atlassian.net/browse/V2-6007)].
 * **Dec 08, 2026** — Resolved production issues (VIN decode delay/navigation performance & classic flow mapped data after YMM update) [[V2-5903](https://empirepixel.atlassian.net/browse/V2-5903)].
 * **Dec 03, 2026** — All MPs (VHREU): Added IP/geo locale detection language suggestion bar for translations (DEV QA Passed) [[V2-6009](https://empirepixel.atlassian.net/browse/V2-6009)].
@@ -15,6 +17,7 @@ This document tracks all QA-verified defect fixes, enhancements, and production 
 * **Nov 27, 2026** — SCC: Migrated SmartCarCheck.uk (228 routes, member area, preview, checkout & Payload CMS) to Next.js and released to production (DEV CIT Passed) [[V2-6015](https://empirepixel.atlassian.net/browse/V2-6015)].
 * **Nov 24, 2026** — Classic Decoder: Resolved all 8 reported members/site JS errors (0 console errors across routes; DEV & PROD CIT Passed) [[V2-5964](https://empirepixel.atlassian.net/browse/V2-5964)].
 * **Nov 24, 2026** — Classic Decoder: Streaming QA feedback fixes [[V2-5899](https://empirepixel.atlassian.net/browse/V2-5899)].
+* **Nov 24, 2026** — PremiumVIN: Migrated to Next.js [[V2-6006](https://empirepixel.atlassian.net/browse/V2-6006)].
 * **Nov 16, 2026** — Changed maintenance dataset from Firestone to Edmunds [[V2-5947](https://empirepixel.atlassian.net/browse/V2-5947)].
 * **Nov 16, 2026** — Classic Decoder: Fixed incorrect VIN dropdown on preview page [[V2-5962](https://empirepixel.atlassian.net/browse/V2-5962)].
 * **Nov 13, 2026** — Classic Decoder: Updates from Sergey (Sprint 101) [[V2-5900](https://empirepixel.atlassian.net/browse/V2-5900)].
