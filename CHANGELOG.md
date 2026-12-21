@@ -5,6 +5,8 @@ This document tracks all QA-verified defect fixes, enhancements, and production 
 ---
 
 ### **December 2026**
+* **Dec 21, 2026** — All sites: Checkout flow changes now go live without rebuild or Cloudflare purge (streaming to non-streaming build structure change) [[V2-6005](https://empirepixel.atlassian.net/browse/V2-6005)].
+* **Dec 21, 2026** — All sites: Cache invalidation improvements with Payload admin cache-clear screen [[V2-6004](https://empirepixel.atlassian.net/browse/V2-6004)].
 * **Dec 21, 2026** — CD: Market value update [[V2-5985](https://empirepixel.atlassian.net/browse/V2-5985)].
 * **Dec 18, 2026** — VDB: Added translation for iframes [[V2-6016](https://empirepixel.atlassian.net/browse/V2-6016)].
 * **Dec 17, 2026** — SCC: In App Purchase [[V2-6065](https://empirepixel.atlassian.net/browse/V2-6065)].
