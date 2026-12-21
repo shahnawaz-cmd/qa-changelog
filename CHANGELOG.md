@@ -5,6 +5,7 @@ This document tracks all QA-verified defect fixes, enhancements, and production 
 ---
 
 ### **December 2026**
+* **Dec 21, 2026** — CD: Market value update [[V2-5985](https://empirepixel.atlassian.net/browse/V2-5985)].
 * **Dec 18, 2026** — VDB: Added translation for iframes [[V2-6016](https://empirepixel.atlassian.net/browse/V2-6016)].
 * **Dec 17, 2026** — SCC: In App Purchase [[V2-6065](https://empirepixel.atlassian.net/browse/V2-6065)].
 * **Dec 16, 2026** — CWA: Updated member area specs [[V2-5801](https://empirepixel.atlassian.net/browse/V2-5801)].
