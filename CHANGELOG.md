@@ -5,13 +5,18 @@ This document tracks all QA-verified defect fixes, enhancements, and production 
 ---
 
 ### **December 2026**
+* **Dec 22, 2026** — MVL: Stripe webhook verification on DEV (report, window sticker, combo, sticker + History Report upsell, UVC and UWS subscriptions; streaming and non-streaming flows; payment events and metadata checked) (DEV QA Passed) [[V2-6110](https://empirepixel.atlassian.net/browse/V2-6110)].
 * **Dec 21, 2026** — All sites: Checkout 2 with updated UI and context-specific Report / Window Sticker upsells based on the preview flow [[V2-5902](https://empirepixel.atlassian.net/browse/V2-5902)].
 * **Dec 21, 2026** — All sites: Checkout flow changes now go live without rebuild or Cloudflare purge (streaming to non-streaming build structure change) [[V2-6005](https://empirepixel.atlassian.net/browse/V2-6005)].
 * **Dec 21, 2026** — All sites: Cache invalidation improvements with Payload admin cache-clear screen [[V2-6004](https://empirepixel.atlassian.net/browse/V2-6004)].
 * **Dec 21, 2026** — CD: Market value update [[V2-5985](https://empirepixel.atlassian.net/browse/V2-5985)].
 * **Dec 18, 2026** — VDB: Added translation for iframes [[V2-6016](https://empirepixel.atlassian.net/browse/V2-6016)].
+* **Dec 17, 2026** — PV & IVR: Member area migrated from Theme 1 to Theme V2 and Garage rebuilt for both; report and sticker generation working [[V2-6110](https://empirepixel.atlassian.net/browse/V2-6110)].
+* **Dec 17, 2026** — MVL: Admin pricing issue with coupon traced to the non-streaming flow; MVL moved to the non-streaming configuration and is stable [[V2-6110](https://empirepixel.atlassian.net/browse/V2-6110)].
 * **Dec 17, 2026** — SCC: In App Purchase [[V2-6065](https://empirepixel.atlassian.net/browse/V2-6065)].
+* **Dec 16, 2026** — CWAMV: Client IP fix verified; orders now pass the client IP (not the server IP) for supported and unsupported currencies (PROD CIT Passed) [[V2-6110](https://empirepixel.atlassian.net/browse/V2-6110)].
 * **Dec 16, 2026** — CWA: Updated member area specs [[V2-5801](https://empirepixel.atlassian.net/browse/V2-5801)].
+* **Dec 14, 2026** — VNCA: Pricing updated on vinnumber.ca/pricing in CAD (Personal Platinum VN10 C$100, VNYRS subscription removed; Dealer reports VND10 C$110, VND25 C$225, VND50 C$400, VND100 C$700; Dealer stickers VNSD10 C$140, VNSD25 C$280, VNSD50 C$500, VNSD100 C$860) [[V2-6110](https://empirepixel.atlassian.net/browse/V2-6110)].
 * **Dec 08, 2026** — CNV: Migrated ConsultaDeVIN.com (288 URLs, Spanish default, Payload CMS, streaming preview, checkout & pricing) to Next.js (DEV & PROD CIT Passed) [[V2-6007](https://empirepixel.atlassian.net/browse/V2-6007)].
 * **Dec 08, 2026** — Resolved production issues (VIN decode delay/navigation performance & classic flow mapped data after YMM update) [[V2-5903](https://empirepixel.atlassian.net/browse/V2-5903)].
 * **Dec 03, 2026** — All MPs (VHREU): Added IP/geo locale detection language suggestion bar for translations (DEV QA Passed) [[V2-6009](https://empirepixel.atlassian.net/browse/V2-6009)].
