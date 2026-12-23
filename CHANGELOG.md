@@ -5,6 +5,7 @@ This document tracks all QA-verified defect fixes, enhancements, and production 
 ---
 
 ### **December 2026**
+* **Dec 23, 2026** — CWA MVP & Multi-platform: Owner Manual upsell on preview and checkout, and new live chat integration [[V2-6132](https://empirepixel.atlassian.net/browse/V2-6132)].
 * **Dec 22, 2026** — All sites: Stripe webhook verification on DEV (report, window sticker, combo, sticker + History Report upsell, UVC and UWS subscriptions; streaming and non-streaming flows; payment events and metadata checked) (DEV QA Passed) [[V2-6110](https://empirepixel.atlassian.net/browse/V2-6110)].
 * **Dec 21, 2026** — All sites: Checkout 2 with updated UI and context-specific Report / Window Sticker upsells based on the preview flow [[V2-5902](https://empirepixel.atlassian.net/browse/V2-5902)].
 * **Dec 21, 2026** — All sites: Checkout flow changes now go live without rebuild or Cloudflare purge (streaming to non-streaming build structure change) [[V2-6005](https://empirepixel.atlassian.net/browse/V2-6005)].
