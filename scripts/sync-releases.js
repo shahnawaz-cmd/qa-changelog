@@ -205,8 +205,8 @@ function syncMissingReleases(entries) {
   for (const entry of [...entries].reverse()) {
     if (!entry.ticket) continue;
 
-    if (ticketCounts[entry.ticket] > 1) {
-      // Ticket logged many times (e.g. V2-6110 daily production updates): one release per entry.
+    if (entry.ticket === "V2-6110") {
+      // V2-6110 holds the daily production updates: one release per entry.
       const base = `rel-${entry.dateIso}-${entry.ticket.toLowerCase()}`;
       const k = (groupCounter[base] = (groupCounter[base] || 0) + 1);
       entry.tag = k === 1 ? base : `${base}-${k}`;
