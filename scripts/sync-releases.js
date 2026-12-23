@@ -190,11 +190,30 @@ function syncMissingReleases(entries) {
     .map(r => `${r.tagName || ''} ${r.name || ''}`.toUpperCase())
     .join('\n');
 
+  const existingTags = new Set(existingReleases.map(r => r.tagName));
+  const ticketCounts = {};
+  for (const entry of entries) {
+    if (entry.ticket) ticketCounts[entry.ticket] = (ticketCounts[entry.ticket] || 0) + 1;
+  }
+
   const missing = [];
   const seenTickets = new Set();
+  const groupCounter = {};
 
-  for (const entry of entries) {
+  // Walk the file bottom-up so the oldest entry of a date+ticket keeps the base tag
+  // and later ones get -2, -3 (matches the tags already created).
+  for (const entry of [...entries].reverse()) {
     if (!entry.ticket) continue;
+
+    if (ticketCounts[entry.ticket] > 1) {
+      // Ticket logged many times (e.g. V2-6110 daily production updates): one release per entry.
+      const base = `rel-${entry.dateIso}-${entry.ticket.toLowerCase()}`;
+      const k = (groupCounter[base] = (groupCounter[base] || 0) + 1);
+      entry.tag = k === 1 ? base : `${base}-${k}`;
+      if (!existingTags.has(entry.tag)) missing.push(entry);
+      continue;
+    }
+
     if (seenTickets.has(entry.ticket)) continue;
     seenTickets.add(entry.ticket);
 
@@ -217,7 +236,7 @@ function syncMissingReleases(entries) {
 
   for (let i = 0; i < missing.length; i++) {
     const entry = missing[i];
-    const tag = `rel-${entry.dateIso}-${entry.ticket.toLowerCase()}`;
+    const tag = entry.tag || `rel-${entry.dateIso}-${entry.ticket.toLowerCase()}`;
     const cleanText = entry.text.replace(/\s*\[\[.*?\]\(.*?\)\]\.?$/, '').trim();
     const shortSummary = cleanText.length > 80 ? `${cleanText.slice(0, 77)}...` : cleanText;
     const title = `${entry.dateFormatted} — ${shortSummary} (${entry.ticket})`.replace(/"/g, '\\"');
