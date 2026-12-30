@@ -5,6 +5,9 @@ This document tracks all QA-verified defect fixes, enhancements, and production 
 ---
 
 ### **December 2026**
+* **Dec 30, 2026** — WSL: Migrated WSL to Next.js [[V2-5981](https://empirepixel.atlassian.net/browse/V2-5981)].
+* **Dec 30, 2026** — Classic Decoder: Updated classic decoding flow [[V2-6137](https://empirepixel.atlassian.net/browse/V2-6137)].
+* **Dec 30, 2026** — All sites: Subscription-based preview pages (x2) and members area logic [[V2-6105](https://empirepixel.atlassian.net/browse/V2-6105)].
 * **Dec 23, 2026** — Production: Auction Report API optimization verified on 999 VINs (233 previously failing VINs now return records; 12 timeouts to retry; concurrent VIN payload mismatch flagged for follow-up) (QA Passed) [[V2-6110](https://empirepixel.atlassian.net/browse/V2-6110)].
 * **Dec 23, 2026** — CWA MVP & Multi-platform: Owner Manual upsell on preview and checkout, and new live chat integration [[V2-6132](https://empirepixel.atlassian.net/browse/V2-6132)].
 * **Dec 22, 2026** — All sites: Stripe webhook verification on DEV (report, window sticker, combo, sticker + History Report upsell, UVC and UWS subscriptions; streaming and non-streaming flows; payment events and metadata checked) (DEV QA Passed) [[V2-6110](https://empirepixel.atlassian.net/browse/V2-6110)].
