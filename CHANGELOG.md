@@ -4,6 +4,9 @@ This document tracks all QA-verified defect fixes, enhancements, and production 
 
 ---
 
+### **January 2027**
+* **Jan 01, 2027** — DVH: Localization and funnel verified across 8 locales (sitemap audit, homepage to checkout, sticker funnel, mobile check) [[V2-6110](https://empirepixel.atlassian.net/browse/V2-6110)].
+
 ### **December 2026**
 * **Dec 30, 2026** — WSL: Migrated WSL to Next.js [[V2-5981](https://empirepixel.atlassian.net/browse/V2-5981)].
 * **Dec 30, 2026** — Classic Decoder: Updated classic decoding flow [[V2-6137](https://empirepixel.atlassian.net/browse/V2-6137)].
